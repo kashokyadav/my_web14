@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Our Products</h2>
+<div class="product"><h3>Buffalo Milk</h3><p>₹70 per liter</p></div>
+<div class="product"><h3>Natural Ghee</h3><p>₹900 per kg</p></div>
+<div class="product"><h3>Paneer</h3><p>₹350 per kg</p></div>
+
+<h2>Feedback</h2>
+<form method="POST">
+  <textarea name="feedback" placeholder="Write your feedback here..." required></textarea><br>
+  <button type="submit">Submit</button>
+</form>
+
+{% if feedback %}
+  <h3>Thank you for your feedback:</h3>
+  <p>{{ feedback }}</p>
+{% endif %}
+{% endblock %}
